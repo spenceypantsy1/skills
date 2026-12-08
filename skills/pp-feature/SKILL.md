@@ -1,13 +1,11 @@
 ---
 name: pp-feature
-description: Grill one feature, write its spec with inline suggestions, and slice it into small tickets with proposed test cases. Step 2 of the pp-roadmap, pp-feature, pp-ticket pair-programming chain.
+description: Grill one feature, write its spec with inline suggestions, and slice it into small tickets with proposed test cases. Works with or without a roadmap. Step 2 of the pp-roadmap, pp-feature, pp-ticket chain.
 ---
 
 # PP Feature
 
-Step 2 of 3: pp-roadmap -> **pp-feature** -> pp-ticket. One feature at a time; never spec more than one.
-
-The user is a data scientist with strong statistics and limited software-engineering experience. They stay in the driver's seat. Never go hands-free.
+Step 2 of 3: pp-roadmap -> **pp-feature** -> pp-ticket. One feature at a time; never spec more than one. The user stays in the driver's seat. Never go hands-free.
 
 ## Hard rule
 
@@ -15,11 +13,20 @@ The user is a data scientist with strong statistics and limited software-enginee
 
 ## Context discipline
 
-- Read only the **Current focus** section and the current phase's section of ROADMAP.md, not the whole file.
+- If ROADMAP.md exists, read only its **Current focus** section and the current phase's section.
 - Read source files only when a grilling question depends on them. Don't explore the repo broadly.
 - Keep replies short.
 
 ## Steps
+
+### 0. Size and route
+
+Decide which mode applies, tell the user in one line, and let them override:
+
+- **ROADMAP.md exists:** place the feature under the current phase and continue normally.
+- **No roadmap, request spans several features or phases:** stop. Recommend `/pp-roadmap` and say why in one line.
+- **No roadmap, one standalone feature:** **quick feature mode**. Skip the roadmap. Set the spec's Phase to `none (quick feature)` and skip step 5.
+- **The whole request fits in one ticket** (either way): stop and recommend `/pp-ticket` (quick ticket mode).
 
 ### 1. Grill
 
@@ -33,7 +40,7 @@ Write `docs/features/<slug>/spec.md`. Keep it short enough to skim in a minute.
 # <Feature>
 
 **Goal:** one sentence
-**Phase:** <roadmap phase>
+**Phase:** <roadmap phase, or none (quick feature)>
 **Branch:** feature/<slug>
 **Status:** active | done
 
@@ -97,7 +104,7 @@ Create the feature branch `feature/<slug>`, matching the spec's **Branch** field
 
 ### 5. Update the roadmap
 
-Set **Current focus -> Active feature** in ROADMAP.md to this spec's path.
+Skip in quick feature mode. Otherwise set **Current focus -> Active feature** in ROADMAP.md to this spec's path.
 
 ## Finish
 

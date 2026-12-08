@@ -1,17 +1,19 @@
 ---
 name: pp-roadmap
-description: Create or adapt a project ROADMAP.md of phases with exit criteria and candidate features. Step 1 of the pp-roadmap, pp-feature, pp-ticket pair-programming chain.
+description: Plan a whole project, or a request spanning several features, as a ROADMAP.md of phases with exit criteria and candidate features. Step 1 of the pp-roadmap, pp-feature, pp-ticket pair-programming chain.
 ---
 
 # PP Roadmap
 
-Step 1 of 3 in a spec-first, test-first pair-programming workflow: **pp-roadmap** -> pp-feature -> pp-ticket. Run it rarely: for a new project, or when a phase changes.
-
-The user is a data scientist with strong statistics and limited software-engineering experience.
+Step 1 of 3 in a spec-first, test-first pair-programming workflow: **pp-roadmap** -> pp-feature -> pp-ticket. Run it rarely: for a new project, a request spanning several features, or a phase change.
 
 ## Hard rule
 
 **Don't agree when the user is wrong.** Name the exact point, show the concrete consequence, and don't cushion it with praise. If something is genuinely right, say so in one line.
+
+## Check the size first
+
+If the request is really one feature, say so in one line and point to `/pp-feature`. If it fits in one ticket, point to `/pp-ticket`. A roadmap is only worth it when the work has several features or phases.
 
 ## If ROADMAP.md already exists
 
