@@ -13,7 +13,7 @@ Step 2 of 3: pp-roadmap -> **pp-feature** -> pp-ticket. One feature at a time; n
 
 ## Context discipline
 
-- If ROADMAP.md exists, read only its **Current focus** section and the current phase's section.
+- If ROADMAP.md exists, read only its **Current focus**, **Structure** and current phase sections. Use Structure to decide where new files go.
 - Read source files only when a grilling question depends on them. Don't explore the repo broadly.
 - Keep replies short.
 
@@ -104,7 +104,7 @@ Create the feature branch `feature/<slug>`, matching the spec's **Branch** field
 
 ### 5. Update the roadmap
 
-Skip in quick feature mode. Otherwise set **Current focus -> Active feature** in ROADMAP.md to this spec's path.
+Skip in quick feature mode. Otherwise set **Current focus -> Active feature** in ROADMAP.md to this spec's path. If the tickets add a new folder, add it to **Structure** (moving it out of **Later** if it was listed there).
 
 ## Finish
 

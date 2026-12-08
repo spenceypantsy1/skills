@@ -20,6 +20,7 @@ If the request is really one feature, say so in one line and point to `/pp-featu
 Adapt it. Don't rewrite it. Keep the user's structure and content, and only make sure it has:
 - for each phase, a one-line **goal** and an **exit criterion** ("phase done when...")
 - a **Current focus** section (format below)
+- a **Structure** section (format below), built from the folders that actually exist
 
 Show the proposed changes as a short list and apply them once the user confirms.
 
@@ -27,7 +28,7 @@ Show the proposed changes as a short list and apply them once the user confirms.
 
 Grill the user on the project's end goal and constraints. Invoke the grilling skill (grill-me / grilling) if it's available. Otherwise ask one question at a time, each with a recommended answer and its trade-off. Then write `ROADMAP.md` at the repo root:
 
-```markdown
+~~~markdown
 # Roadmap: <project>
 
 **End goal:** one sentence
@@ -36,6 +37,16 @@ Grill the user on the project's end goal and constraints. Invoke the grilling sk
 - **Phase:** <phase name>
 - **Active feature:** <docs/features/<slug>/spec.md, or none>
 
+## Structure
+```
+<repo>/
+  src/<package>/     <one-line purpose>
+  tests/             mirrors src/
+  docs/features/     specs and tickets
+  docs/quick/        quick tickets
+```
+**Later:** `<folder>/`: added when <phase or feature> needs it
+
 ## Phase 1: <name>
 **Goal:** one sentence
 **Done when:** testable exit criterion
@@ -43,12 +54,13 @@ Grill the user on the project's end goal and constraints. Invoke the grilling sk
 - <one-line feature idea>  (not specs; those come later)
 
 ## Phase 2: ...
-```
+~~~
 
 ## Scope discipline
 
 - Candidate features are one-liners. Never spec them here.
 - Candidate features are capabilities that cut through modules (e.g. "load X data and read it back"), not one feature per module ("build the connector", "build storage").
+- The Structure tree shows only folders that exist or that the current phase needs, each with a one-line purpose. Folders for later phases go under **Later** as one-liners. Never create empty placeholder folders.
 - Push back on phases that are mostly infrastructure with no path to a result. Plumbing should only be built when a feature needs it.
 
 ## Finish
