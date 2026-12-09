@@ -29,13 +29,4 @@
 
 # Coding workflow
 
-For coding work in my projects, use the pp (pair programming) skills. I drive (pseudocode and code); you navigate (plan, write tests, review).
-
-| Situation | Skill |
-|---|---|
-| Small task or bug fix | `/pp-ticket` (quick ticket mode) |
-| One feature | `/pp-feature` |
-| Whole project, or a request spanning several features | `/pp-roadmap` |
-| Continue where I left off | `/pp-ticket` |
-
-If I describe a coding task without naming a skill, pick the route and tell me which one in a single line before starting.
+For coding work in my projects, use the `pp` skill, even when I describe a task without typing `/pp`. I lead every design decision and every line of pseudocode; you navigate.
